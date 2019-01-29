@@ -2,7 +2,7 @@
   - [其他项目](https://github.com/kiaorahao/IA003BP/wiki/%E4%BF%A1%E5%88%86%E9%A1%B9%E7%9B%AE%E6%B8%85%E5%8D%95.md)
 
 # 最终报告
-  - [1. VR学科的全局认识](https://github.com/kiaorahao/IA003BP/wiki/%E5%85%B6%E4%BB%96%E9%A1%B9%E7%9B%AE.md)
+- [1. VR学科的全局认识](https://github.com/kiaorahao/IA003BP/wiki/%E5%85%B6%E4%BB%96%E9%A1%B9%E7%9B%AE.md)
     - [1.1 时间：前世今生](https://github.com/kiaorahao/IA003BP/wiki/%E5%85%B6%E4%BB%96%E9%A1%B9%E7%9B%AE.md)
     - [1.2 空间](https://github.com/kiaorahao/IA003BP/wiki/%E5%85%B6%E4%BB%96%E9%A1%B9%E7%9B%AE.md)
     - [1.3 变量关系](https://github.com/kiaorahao/IA003BP/wiki/%E5%85%B6%E4%BB%96%E9%A1%B9%E7%9B%AE.md)
