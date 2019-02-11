@@ -14,7 +14,7 @@
     - [3.1 时间：前世今生](https://github.com/kiaorahao/IA003BP/wiki/%E5%85%B6%E4%BB%96%E9%A1%B9%E7%9B%AE.md)
     - [3.2 空间](https://github.com/kiaorahao/IA003BP/wiki/%E5%85%B6%E4%BB%96%E9%A1%B9%E7%9B%AE.md)
     - [3.3 变量关系](https://github.com/kiaorahao/IA003BP/wiki/%E5%85%B6%E4%BB%96%E9%A1%B9%E7%9B%AE.md)
-- 4. 数字展示行业典型企业分析
+- [4. 数字展示行业典型企业分析](https://github.com/kiaorahao/IA003BP/wiki/4.-digital-display.md)
     - 4.1 行业龙头企业-风语筑 全局认识
        - [4.1.1 时间](https://github.com/kiaorahao/IA003BP/wiki/4.1.1-Time.md)
        - [4.1.2 空间](https://github.com/kiaorahao/IA003BP/wiki/4.1.2-space.md)
