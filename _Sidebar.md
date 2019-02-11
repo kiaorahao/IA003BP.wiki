@@ -2,11 +2,11 @@
 - [其他项目](https://github.com/kiaorahao/IA003BP/wiki/%E4%BF%A1%E5%88%86%E9%A1%B9%E7%9B%AE%E6%B8%85%E5%8D%95.md)
 - [项目工具](https://github.com/kiaorahao/IA003BP/wiki/%E9%A1%B9%E7%9B%AE%E5%B7%A5%E5%85%B7)
 # 最终报告
-- 1. VR学科的全局认识
+- 1\. VR学科的全局认识
     - [1.1 时间：前世今生](https://github.com/kiaorahao/IA003BP/wiki/%E5%85%B6%E4%BB%96%E9%A1%B9%E7%9B%AE.md)
     - [1.2 空间](https://github.com/kiaorahao/IA003BP/wiki/%E5%85%B6%E4%BB%96%E9%A1%B9%E7%9B%AE.md)
     - [1.3 变量关系](https://github.com/kiaorahao/IA003BP/wiki/%E5%85%B6%E4%BB%96%E9%A1%B9%E7%9B%AE.md)
-- 2. VR行业的全局认识
+- 2\. VR行业的全局认识
     - [2.1 时间：前世今生](https://github.com/kiaorahao/IA003BP/wiki/2.1-time.md)
     - [2.2 空间](https://github.com/kiaorahao/IA003BP/wiki/2.2-space.md)
     - [2.3 变量关系](https://github.com/kiaorahao/IA003BP/wiki/2.3-Variable.md)
@@ -19,5 +19,5 @@
     - [4.2 国内竞争企业分析](https://github.com/kiaorahao/IA003BP/wiki/4.2-local-company.md)
     - [4.3 国外对标企业分析](https://github.com/kiaorahao/IA003BP/wiki/4.3-world-compare.md)
 - [5. 结论与洞察](https://github.com/kiaorahao/IA003BP/wiki/5-conclusion.md)
-- 6. BP实践
+- 6\. BP实践
     - 6.1 **山佛教VR体验馆
