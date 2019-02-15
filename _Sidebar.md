@@ -1,7 +1,7 @@
 # 参考
 - [其他项目](https://github.com/kiaorahao/IA003BP/wiki/%E4%BF%A1%E5%88%86%E9%A1%B9%E7%9B%AE%E6%B8%85%E5%8D%95.md)
 - [项目工具](https://github.com/kiaorahao/IA003BP/wiki/%E9%A1%B9%E7%9B%AE%E5%B7%A5%E5%85%B7)
-# 最终报告
+# 最终报告-虚拟现实技术在数字展示行业应用分析
 - 1\. VR学科的全局认识
     - [1.1 时间：前世今生](https://github.com/kiaorahao/IA003BP/wiki/1.1-time.md)
     - [1.2 空间](https://github.com/kiaorahao/IA003BP/wiki/1.2-space.md)
